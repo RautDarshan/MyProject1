@@ -3,9 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Explore egg packs for everyday meals from Krishana Bane Egg Company.">
+    <title>Krishana Bane Egg Company | Eggs for Every Day</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Welcome to the Index Page</h1>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Krishana Bane Egg Company home">
+            <span class="brand-mark" aria-hidden="true">🥚</span>
+            <span>Krishana Bane <strong>Egg Company</strong></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="active" href="index.html" aria-current="page">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a class="header-order" href="contact.html">Order / Enquire <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+        <section class="hero section-wrap">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> SIMPLE, EVERYDAY GOODNESS</p>
+                <h1>Good eggs.<br><span>Good mornings.</span></h1>
+                <p class="hero-description">A little something for breakfast, baking, and all the meals in between. Find the pack that works for your home.</p>
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#shop">Explore egg packs <span aria-hidden="true">↓</span></a>
+                    <a class="text-link" href="about.html">Get to know us <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="hero-note"><span aria-hidden="true">✳</span> Everyday eggs, made easy to order.</div>
+            </div>
+            <div class="hero-art" aria-label="Illustration of eggs in a carton" role="img">
+                <span class="art-sun"></span>
+                <span class="art-leaf art-leaf-one"></span>
+                <span class="art-leaf art-leaf-two"></span>
+                <div class="egg-carton">
+                    <div class="egg-row">
+                        <span class="egg"></span><span class="egg"></span><span class="egg"></span><span class="egg"></span>
+                    </div>
+                    <div class="carton-base"></div>
+                    <span class="carton-label">GOOD THINGS<br>INSIDE</span>
+                </div>
+                <span class="art-caption">A fresh start<br>to your day.</span>
+            </div>
+        </section>
+
+        <section class="benefits section-wrap" aria-label="Why choose us">
+            <div><span class="benefit-icon">01</span><span>Everyday essentials</span></div>
+            <div><span class="benefit-icon">02</span><span>Pack sizes for your home</span></div>
+            <div><span class="benefit-icon">03</span><span>Easy ordering</span></div>
+        </section>
+
+        <section class="shop-section" id="shop">
+            <div class="section-wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">PICK YOUR PACK</p>
+                        <h2>Eggs for your table.</h2>
+                    </div>
+                    <p>Choose a pack size and contact us to confirm current availability and pricing.</p>
+                </div>
+                <div class="product-grid">
+                    <article class="product-card">
+                        <div class="product-visual product-visual-small"><span class="product-egg">🥚</span><span class="pack-count">06</span></div>
+                        <div class="product-info">
+                            <p class="product-type">A SMALLER PACK</p>
+                            <h3>Half-dozen eggs</h3>
+                            <p>Just right for a few breakfasts or a favourite recipe.</p>
+                            <a class="product-link" href="contact.html">Enquire to order <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-visual product-visual-medium"><span class="product-egg">🥚</span><span class="pack-count">12</span></div>
+                        <div class="product-info">
+                            <p class="product-type">THE EVERYDAY PICK</p>
+                            <h3>One dozen eggs</h3>
+                            <p>A handy pack for breakfasts, lunches, and baking.</p>
+                            <a class="product-link" href="contact.html">Enquire to order <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-visual product-visual-large"><span class="product-egg">🥚</span><span class="pack-count">30</span></div>
+                        <div class="product-info">
+                            <p class="product-type">FOR THE WHOLE HOUSE</p>
+                            <h3>Tray of eggs</h3>
+                            <p>A bigger pack for busy kitchens and sharing.</p>
+                            <a class="product-link" href="contact.html">Enquire to order <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                </div>
+                <p class="price-note">Pack sizes are examples. Confirm available sizes and prices when ordering.</p>
+            </div>
+        </section>
+
+        <section class="story-banner section-wrap">
+            <div class="story-mark" aria-hidden="true">K<span>B</span></div>
+            <div>
+                <p class="eyebrow">A LITTLE ABOUT US</p>
+                <h2>Good food starts with the simple things.</h2>
+                <p>Krishana Bane Egg Company is here to make it easy to find the eggs you need for everyday cooking.</p>
+                <a class="text-link" href="about.html">Our story <span aria-hidden="true">↗</span></a>
+            </div>
+            <span class="story-spark" aria-hidden="true">✳</span>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">🥚</span><span>Krishana Bane <strong>Egg Company</strong></span></a>
+        <p>Good eggs for everyday meals.</p>
+        <div class="footer-links"><a href="about.html">About</a><a href="contact.html">Contact & orders</a></div>
+        <span class="copyright">© <span id="year">2026</span> Krishana Bane Egg Company</span>
+    </footer>
 </body>
 </html>
